@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatbot IA — FastAPI + Gemini</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="chat-shell">
+    <header class="chat-header">
+      <div>
+        <h1>Chatbot IA</h1>
+        <p>FastAPI + Google Gemini</p>
+      </div>
+      <button id="reset-btn" type="button" class="secondary-btn">Nova conversa</button>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="message bot">
+        Olá! Como posso te ajudar hoje?
+      </div>
+    </section>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="user-input"
+        type="text"
+        placeholder="Digite sua mensagem..."
+        autocomplete="off"
+        required
+      />
+      <button id="send-btn" type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
