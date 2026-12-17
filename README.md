@@ -2,7 +2,7 @@
 
 Aplicação web de chatbot com integração real à API do Google Gemini (`gemini-3.5-flash-lite`), construída com **FastAPI** no back-end e uma interface leve em **HTML, CSS e JavaScript** servida pela própria API.
 
-> **Demo online:** `https://seu-app.onrender.com` *(substitua pela URL gerada no Render)*
+> **Demo online:** `https://pixel-chatbot-dhgw.onrender.com` 
 
 ## Funcionalidades
 
