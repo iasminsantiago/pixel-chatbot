@@ -38,7 +38,7 @@ pixel-chatbot/
 1. Clone o repositório e entre na pasta do projeto:
 
 ```bash
-git clone [https://github.com/SEU-USUARIO/pixel-chatbot.git](https://github.com/SEU-USUARIO/pixel-chatbot.git)
+git clone https://github.com/iasminsantiago/pixel-chatbot.git
 cd pixel-chatbot
 ```
 
