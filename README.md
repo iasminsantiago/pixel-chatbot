@@ -2,7 +2,8 @@
 
 Aplicação web de chatbot com integração real à API do Google Gemini (`gemini-3.5-flash-lite`), construída com **FastAPI** no back-end e uma interface leve em **HTML, CSS e JavaScript** servida pela própria API.
 
-> **Demo online:** `https://pixel-chatbot-dhgw.onrender.com` 
+> **Demo online:** `https://pixel-chatbot-dhgw.onrender.com`
+![Interface do Pixel Chatbot](assets/preview.png)
 
 ## Funcionalidades
 
@@ -24,6 +25,8 @@ pixel-chatbot/
 │   ├── index.html       # Interface do chat
 │   ├── styles.css       # Estilização
 │   └── app.js           # Comunicação com a API (fetch) e controle da sessão
+├── assets/
+│   └── preview.png
 └── README.md
 ```
 
